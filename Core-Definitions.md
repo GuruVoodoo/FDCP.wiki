@@ -39,4 +39,3 @@
 Pure mathematical exponential growth of state space vs linear/superlinear constraint → bounded viable region near origin, brittleness elsewhere.
 
 The framework is a conservation law on information/entropy in finite systems.
-[← Back to Home](Home) | [Next: The Power Inversion Theorem →](The Power Inversion Theorem )
